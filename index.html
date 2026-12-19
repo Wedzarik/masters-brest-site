@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="Отделочные работы в Бресте: штукатурка, шпаклёвка и другие виды внутренней отделки. Бригада из трёх мастеров. Ленинский и Московский районы.">
+  <title>Отделочные работы в Бресте — бригада мастеров</title>
+  <style>
+    :root{--ink:#17251f;--muted:#66736c;--paper:#f5f4ef;--white:#fff;--lime:#d8f36a;--line:#e4e6df;--dark:#17251f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{padding:22px 0;position:absolute;inset:0 0 auto;z-index:2;color:#fff}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--lime)}
+    .navlinks{display:flex;gap:26px;font-size:14px;color:#e3e9e3}.nav-cta{padding:11px 17px;border-radius:999px;background:var(--lime);color:var(--dark);font-weight:750;font-size:14px}
+    .hero{min-height:690px;padding:155px 0 90px;background:linear-gradient(100deg,rgba(13,27,21,.94),rgba(13,27,21,.68)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover;color:#fff;display:flex;align-items:center}
+    .hero-content{max-width:760px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--lime);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.13em}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.055em;margin:22px 0}.hero p{font-size:18px;color:#d4ddd6;max-width:590px;margin:0 0 32px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:999px;font-weight:800;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--lime);color:var(--dark)}.btn-outline{border:1px solid #ffffff70;color:#fff}
+    .hero-note{margin-top:55px;display:flex;gap:24px;flex-wrap:wrap;color:#dce4dd;font-size:13px}.hero-note span{display:flex;align-items:center;gap:8px}
+    section{padding:92px 0}.section-head{max-width:650px;margin-bottom:42px}.kicker{color:#718044;font-size:12px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.045em;line-height:1.08;margin:12px 0}.section-head p{color:var(--muted);font-size:16px;margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.service{background:#fff;border:1px solid var(--line);border-radius:20px;padding:27px;min-height:205px}.service .num{font-size:12px;color:#87917e;font-weight:800}.service h3{font-size:21px;letter-spacing:-.03em;margin:27px 0 8px}.service p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#e9ece3}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-visual{min-height:390px;border-radius:24px;background:url('https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=85') center/cover;position:relative;overflow:hidden}.about-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#17251f55,transparent 65%)}
+    .team-badge{position:absolute;z-index:1;bottom:22px;left:22px;background:var(--lime);padding:15px 18px;border-radius:14px;font-weight:850}.about-copy h2{font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-.045em;margin:12px 0 18px}.about-copy p{color:#56635a}.checks{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:12px}.checks li{display:flex;gap:11px;align-items:flex-start;font-weight:650;font-size:14px}.check{flex:none;width:21px;height:21px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-size:12px}
+    .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.area-card{padding:28px;border:1px solid var(--line);border-radius:20px;background:#fff}.area-card h3{margin:0 0 8px;font-size:20px}.area-card p{margin:0;color:var(--muted);font-size:14px}
+    .contact{background:var(--dark);color:#fff}.contact .kicker{color:var(--lime)}.contact .section-head p{color:#b9c5bc}.contact-grid{display:grid;grid-template-columns:1fr;gap:24px}.contact-card{border:1px solid #ffffff25;border-radius:20px;padding:26px}.contact-card small{display:block;color:#aab8ad;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:11px;margin-bottom:12px}.contact-card a{font-size:clamp(20px,3vw,29px);font-weight:800;letter-spacing:-.03em;overflow-wrap:anywhere}.contact-card a:hover{color:var(--lime)}.contact-bottom{margin-top:32px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact-bottom p{color:#b9c5bc;margin:0;font-size:14px}
+    footer{background:#101b16;color:#9eaaa1;padding:22px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{min-height:650px;padding-top:130px}.services{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.about-visual{min-height:290px}.area-grid{grid-template-columns:1fr}section{padding:70px 0}}
+    @media(max-width:480px){.wrap{width:min(100% - 30px,1120px)}.services{grid-template-columns:1fr}.hero p{font-size:16px}.hero-note{gap:12px;flex-direction:column}.btn{width:100%}.contact-card a{font-size:21px}}
+
+
+    .gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .gallery-card{position:relative;min-height:280px;overflow:hidden;border-radius:20px;background:#e6e9df;border:1px solid var(--line);display:flex;align-items:flex-end;text-align:left;padding:22px;color:#fff;isolation:isolate}
+    .gallery-card:before{content:"";position:absolute;inset:0;background-image:var(--gallery-image);background-size:cover;background-position:center;z-index:-2;transition:transform .45s ease}
+    .gallery-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,27,21,.88),rgba(13,27,21,.04) 75%);z-index:-1}
+    .gallery-card:hover:before{transform:scale(1.05)}
+    .gallery-placeholder{max-width:320px}
+    .gallery-symbol{display:none}
+    .gallery-card h3{margin:0 0 6px;font-size:21px}
+    .gallery-card p{margin:0;color:#e3e9e3;font-size:13px}
+    .gallery-note{margin-top:20px;color:var(--muted);font-size:13px}
+    @media(max-width:600px){.gallery-grid{grid-template-columns:1fr}.gallery-card{min-height:210px}}
+
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .why-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .why-icon{width:42px;height:42px;border-radius:13px;background:#edf4d8;display:grid;place-items:center;font-size:20px}
+    .why-card h3{margin:18px 0 7px;font-size:18px}.why-card p{margin:0;color:var(--muted);font-size:14px}
+    .calc-wrap{display:grid;grid-template-columns:1fr .85fr;gap:22px;align-items:start}
+    .calc-panel,.request-panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+    .field{display:grid;gap:8px;margin:0 0 18px}.field label,.field-label{font-size:13px;font-weight:800}
+    .field input,.field select,.field textarea{width:100%;border:1px solid #dfe4da;border-radius:11px;padding:13px 14px;background:#fbfcf9;color:var(--ink);font:inherit;outline:none}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:#9bb64b;box-shadow:0 0 0 3px #d8f36a55}
+    .service-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:9px}
+    .service-option{display:flex;align-items:center;gap:9px;padding:11px;border:1px solid var(--line);border-radius:11px;font-size:13px;font-weight:650}
+    .service-option input{accent-color:#667d2c;width:16px;height:16px}
+    .calc-result{background:var(--dark);color:#fff;border-radius:16px;padding:23px;margin-top:20px}
+    .calc-result small{color:#c3d0c5}.calc-result strong{display:block;font-size:28px;letter-spacing:-.04em;margin:4px 0}
+    .calc-result p{font-size:13px;color:#c3d0c5;margin:8px 0 0}
+    .request-panel h3{font-size:22px;margin:0 0 8px}.request-panel>p{font-size:14px;color:var(--muted);margin:0 0 22px}
+    .request-panel textarea{min-height:110px;resize:vertical}
+    .form-note{font-size:12px;color:var(--muted);margin:12px 0 0}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:760px){.why-grid{grid-template-columns:1fr 1fr}.calc-wrap{grid-template-columns:1fr}}
+    @media(max-width:480px){.why-grid{grid-template-columns:1fr}.service-options{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">МАСТЕРА<span>.</span>БРЕСТ</a>
+  <nav class="navlinks"><a href="#services">Услуги</a><a href="#about">О бригаде</a><a href="#gallery">Наши работы</a><a href="#calculator">Калькулятор</a><a href="#why">Преимущества</a><a href="#process">Как работаем</a><a href="#contacts">Контакты</a></nav>
+  <a class="nav-cta" href="tel:+375298000303">Позвонить</a>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow"><span class="dot"></span> Отделочные работы · Брест</div>
+      <h1>Аккуратная отделка<br>вашего помещения</h1>
+      <p>Выполняем штукатурку, шпаклёвку (шпатлёвку), работы с гипсокартоном, укладку ламината и другие виды внутренней отделки. Помогаем подготовить стены и поверхности к следующему этапу ремонта — покраске, оклейке обоями или нанесению декоративного покрытия. Работаем бригадой из трёх человек в Ленинском и Московском районах Бреста. Расскажите, что нужно сделать, — обсудим вашу задачу.</p>
+      <div class="actions"><a class="btn btn-outline" href="mailto:danielferrari488@gmail.com">Написать на почту</a></div>
+      <div class="hero-note"><span>✓ Бригада из 3 мастеров</span><span>✓ Объём работ обсуждается</span><span>✓ Брест: два района</span></div>
+    </div></div>
+  </section>
+
+  <section id="services"><div class="wrap">
+    <div class="section-head"><div class="kicker">Что выполняем</div><h2>Основные виды работ</h2><p>Можно заказать один конкретный этап или обсудить несколько видов работ для одного помещения. Перед началом важно понять состояние поверхностей, желаемый результат и особенности объекта. Напишите нам, какие помещения планируете отделывать и что требуется сделать.</p></div>
+    <div class="services">
+      <article class="service"><div class="num">01 / ПОДГОТОВКА</div><h3>Штукатурка</h3><p>Подготовка и выравнивание стен под дальнейшую отделку. Обсудим состояние поверхности и подходящий вариант подготовки с учётом дальнейшего покрытия.</p></article>
+      <article class="service"><div class="num">02 / ВЫРАВНИВАНИЕ</div><h3>Шпаклёвка (шпатлёвка)</h3><p>Выравнивание и подготовка поверхностей к покраске, оклейке обоями и другим финишным покрытиям. Объём работ зависит от исходного состояния стен.</p></article>
+      <article class="service"><div class="num">03 / КОНСТРУКЦИИ</div><h3>Гипсокартон</h3><p>Работы с гипсокартоном: монтаж конструкций и подготовка поверхностей под дальнейшую отделку. Конкретную задачу обсудим заранее.</p></article>
+      <article class="service"><div class="num">04 / ПОЛЫ</div><h3>Укладка ламината</h3><p>Укладка ламината и сопутствующая подготовка основания. Особенности помещения и объём работ уточняются при обращении.</p></article>
+      <article class="service"><div class="num">05 / ДРУГОЕ</div><h3>Другие отделочные работы</h3><p>Если вам требуется другой вид внутренней отделки, опишите задачу. Уточним детали и обсудим возможность выполнения.</p></article>
+    </div>
+  </div></section>
+
+  <section class="about" id="about"><div class="wrap about-grid">
+    <div class="about-visual"><div class="team-badge">3 человека · одна бригада</div></div>
+    <div class="about-copy"><div class="kicker">О бригаде</div><h2>Работаем вместе — отвечаем за результат</h2><p>Мы — бригада из трёх человек, занимающаяся отделочными работами в Бресте. Работаем с задачами разного объёма: от отдельного этапа подготовки стен до нескольких видов отделки в помещении. Для нас важно заранее понять, какой результат вы хотите получить, какие поверхности нужно обработать и какие работы уже выполнены. Так проще согласовать состав работ и избежать недопонимания.</p>
+      <ul class="checks"><li><span class="check">✓</span><span>Обсуждаем объём и особенности объекта заранее.</span></li><li><span class="check">✓</span><span>Можно обратиться по отдельной услуге или комплексу работ.</span></li><li><span class="check">✓</span><span>Отвечаем на вопросы по телефону и электронной почте.</span></li></ul>
+    </div>
+  </div></section>
+
+
+
+  <section id="gallery"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Примеры отделки</div><h2>Наши работы</h2><p>Ниже — иллюстративные фотографии интерьеров и отделки. Позже их можно заменить снимками ваших собственных объектов.</p></div>
+    <div class="gallery-grid">
+      <article class="gallery-card reveal" style="--gallery-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=85')"><div class="gallery-placeholder"><h3>Штукатурка</h3><p>Иллюстративное фото процесса отделки</p></div></article>
+      <article class="gallery-card reveal" style="--gallery-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85')"><div class="gallery-placeholder"><h3>Шпаклёвка</h3><p>Пример интерьера после подготовки поверхностей</p></div></article>
+      <article class="gallery-card reveal" style="--gallery-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85')"><div class="gallery-placeholder"><h3>Гипсокартон</h3><p>Иллюстративный пример отделки помещения</p></div></article>
+      <article class="gallery-card reveal" style="--gallery-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85')"><div class="gallery-placeholder"><h3>Укладка ламината</h3><p>Пример готового интерьера</p></div></article>
+    </div>
+    <p class="gallery-note">Фотографии на этой странице служат примерами и не заявляются как портфолио бригады. Для настоящего портфолио добавим ваши фотографии объектов.</p>
+  </div></section>
+
+  <section id="why"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Наш подход</div><h2>Почему удобно работать с нами</h2><p>Небольшая бригада, прямое общение и понятное согласование задач до начала работ.</p></div>
+    <div class="why-grid">
+      <article class="why-card reveal"><div class="why-icon">👷</div><h3>Одна команда</h3><p>Три человека работают как одна бригада — проще согласовать ход работ и детали.</p></article>
+      <article class="why-card reveal"><div class="why-icon">📋</div><h3>Обсуждаем заранее</h3><p>Уточняем задачу, объём и состояние помещения до договорённости о работе.</p></article>
+      <article class="why-card reveal"><div class="why-icon">📍</div><h3>Работаем в Бресте</h3><p>Сосредоточены на Ленинском и Московском районах, без распыления по городам.</p></article>
+    </div>
+  </div></section>
+
+  <section id="calculator" class="about"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Планирование работ</div><h2>Калькулятор заявки</h2><p>Выберите нужные работы и укажите площадь. Калькулятор соберёт данные для обращения — стоимость и сроки согласуем после уточнения деталей объекта.</p></div>
+    <div class="calc-wrap">
+      <div class="calc-panel reveal">
+        <div class="field"><span class="field-label">Какие работы нужны?</span>
+          <div class="service-options">
+            <label class="service-option"><input type="checkbox" name="calc-service" value="Штукатурка"> Штукатурка</label>
+            <label class="service-option"><input type="checkbox" name="calc-service" value="Шпаклёвка / шпатлёвка"> Шпаклёвка</label>
+            <label class="service-option"><input type="checkbox" name="calc-service" value="Гипсокартон"> Гипсокартон</label>
+            <label class="service-option"><input type="checkbox" name="calc-service" value="Укладка ламината"> Укладка ламината</label>
+            <label class="service-option"><input type="checkbox" name="calc-service" value="Другие отделочные работы"> Другие отделочные работы</label>
+          </div>
+        </div>
+        <div class="field"><label for="calc-area">Примерная площадь, м²</label><input id="calc-area" type="number" min="1" max="100000" placeholder="Например, 45"></div>
+        <div class="field"><label for="calc-district">Район объекта</label><select id="calc-district"><option value="">Выберите район</option><option>Ленинский</option><option>Московский</option></select></div>
+        <div class="calc-result" aria-live="polite"><small>Ваш предварительный запрос</small><strong id="calc-summary">Укажите детали</strong><p id="calc-details">Выберите виды работ и введите площадь — мы подготовим данные для заявки.</p></div>
+      </div>
+      <div class="request-panel reveal">
+        <h3>Оставить заявку</h3><p>Заполните контакты и кратко опишите объект. Откроется почтовое приложение с готовым письмом.</p>
+        <form id="request-form">
+          <div class="field"><label for="client-name">Как к вам обращаться?</label><input id="client-name" name="name" required maxlength="80" placeholder="Ваше имя"></div>
+          <div class="field"><label for="client-email">Ваш e-mail для ответа</label><input id="client-email" name="email" type="email" required maxlength="120" placeholder="name@example.com"></div>
+          <div class="field"><label for="client-message">Комментарий к заказу</label><textarea id="client-message" name="message" maxlength="1200" placeholder="Что нужно сделать, адрес или ориентир, удобное время для связи..."></textarea></div>
+          <button class="btn btn-primary" type="submit" style="border:0;cursor:pointer;width:100%">Подготовить заявку ↗</button>
+          <p class="form-note">Нажатие откроет ваше почтовое приложение. Заявка не отправляется автоматически.</p>
+        </form>
+      </div>
+    </div>
+  </div></section>
+
+
+  <section id="process"><div class="wrap">
+    <div class="section-head reveal"><div class="kicker">Понятный порядок</div><h2>Как начинается сотрудничество</h2><p>Чтобы обсудить отделку, не нужно заранее готовить сложное техническое задание. Достаточно описать помещение и рассказать, какой результат вам нужен.</p></div>
+    <div class="services">
+      <article class="service reveal"><div class="num">ШАГ 01</div><h3>Вы описываете задачу</h3><p>Расскажите, где находится объект, какие поверхности требуют отделки и какие работы вы рассматриваете. Можно добавить площадь и фотографии в письме.</p></article>
+      <article class="service reveal"><div class="num">ШАГ 02</div><h3>Уточняем детали</h3><p>Обсуждаем состояние помещения, перечень необходимых работ и другие важные особенности. При необходимости уточняем информацию по объекту.</p></article>
+      <article class="service reveal"><div class="num">ШАГ 03</div><h3>Согласуем дальнейшие действия</h3><p>После обсуждения задачи можно перейти к согласованию объёма работ, условий и возможного времени выполнения.</p></article>
+    </div>
+  </div></section>
+
+  <section id="area"><div class="wrap">
+    <div class="section-head"><div class="kicker">Где работаем</div><h2>Брест — Ленинский и Московский районы</h2><p>Принимаем обращения по объектам в Ленинском и Московском районах Бреста. В сообщении укажите район, улицу или ближайший ориентир, а также коротко опишите помещение. Так мы сможем сразу понять, относится ли адрес к нашей зоне работы, и обсудить дальнейшие шаги.</p></div>
+    <div class="area-grid"><div class="area-card"><h3>Ленинский район</h3><p>Отделочные работы на объектах в Ленинском районе Бреста.</p></div><div class="area-card"><h3>Московский район</h3><p>Отделочные работы на объектах в Московском районе Бреста.</p></div></div>
+  </div></section>
+
+  <section class="contact" id="contacts"><div class="wrap">
+    <div class="section-head"><div class="kicker">Связаться с нами</div><h2>Расскажите, что нужно сделать</h2><p>Напишите нам на электронную почту и расскажите, какой ремонт планируется. Укажите адрес или район, примерную площадь, нужные виды отделки и любые важные детали. Мы ознакомимся с обращением и сможем обсудить с вами задачу и дальнейшие действия.</p></div>
+    <div class="contact-grid">
+      <div class="contact-card"><small>Телефон для звонков</small><a href="tel:+375298000303">+375 (29) 800-03-03</a></div>
+      <div class="contact-card"><small>Почта для вопросов</small><a href="mailto:danielferrari488@gmail.com">danielferrari488@gmail.com</a></div>
+    </div>
+    <div class="contact-bottom"><p>Брест · Ленинский и Московский районы</p><a class="btn btn-primary" href="tel:+375298000303">Позвонить сейчас&nbsp; ↗</a></div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Мастера.Брест</span><span>Отделочные работы в Бресте</span></div></footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const areaInput = document.getElementById('calc-area');
+const districtInput = document.getElementById('calc-district');
+const serviceInputs = [...document.querySelectorAll('input[name="calc-service"]')];
+const summary = document.getElementById('calc-summary');
+const details = document.getElementById('calc-details');
+
+function updateEstimate(){
+  const selected = serviceInputs.filter(x => x.checked).map(x => x.value);
+  const area = Number(areaInput.value);
+  const district = districtInput.value;
+  const validArea = Number.isFinite(area) && area > 0;
+  if (!selected.length && !validArea && !district) {
+    summary.textContent = 'Укажите детали';
+    details.textContent = 'Выберите виды работ и введите площадь — мы подготовим данные для заявки.';
+    return;
+  }
+  summary.textContent = validArea ? `${area.toLocaleString('ru-RU')} м²` : 'Запрос без площади';
+  const parts = [];
+  parts.push(selected.length ? selected.join(', ') : 'Виды работ не выбраны');
+  if (district) parts.push(`${district} район`);
+  details.textContent = parts.join(' · ') + '. Это не расчёт цены: стоимость согласуется после уточнения состояния и особенностей объекта.';
+}
+[...serviceInputs, areaInput, districtInput].forEach(el => el.addEventListener('input', updateEstimate));
+
+document.getElementById('request-form').addEventListener('submit', function(event){
+  event.preventDefault();
+  const name = document.getElementById('client-name').value.trim();
+  const email = document.getElementById('client-email').value.trim();
+  const message = document.getElementById('client-message').value.trim();
+  const selected = serviceInputs.filter(x => x.checked).map(x => x.value);
+  const area = areaInput.value.trim();
+  const district = districtInput.value;
+  const body = [
+    `Имя: ${name}`,
+    `E-mail для ответа: ${email}`,
+    `Район: ${district || 'не указан'}`,
+    `Площадь: ${area ? area + ' м²' : 'не указана'}`,
+    `Виды работ: ${selected.length ? selected.join(', ') : 'не указаны'}`,
+    '',
+    'Комментарий:',
+    message || 'не указан'
+  ].join('\\n');
+  const subject = encodeURIComponent('Заявка на отделочные работы — Брест');
+  window.location.href = `mailto:danielferrari488@gmail.com?subject=${subject}&body=${encodeURIComponent(body)}`;
+});
+
+const revealItems = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.12});
+  revealItems.forEach(item => observer.observe(item));
+} else {
+  revealItems.forEach(item => item.classList.add('visible'));
+}
+</script>
+
+</body>
+</html>
